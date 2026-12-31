@@ -1,574 +1,318 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-<title>Mes « Carnets de réflexion », blog dissident de réinformation</title>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width">
-<meta name="description" content="Articles autour du catholicisme contemporain, les réseaux de pouvoir du progressisme, les attaques de la gauche médiatique, la liberté d'expression.">
-<meta property="og:site_name" content="Mes « Carnets de réflexion »"/>
-<meta property="og:title" content="Bienvenue sur les Carnets de réflexion" />
-<meta property="og:description" content="Nous savons qu'ils mentent. Ils savent qu'ils mentent. Ils savent que nous savons qu'ils mentent. Nous savons qu'ils savent que nous savons qu'ils mentent. Et pourtant, ils persistent à mentir." /> 
-<meta property="og:type" content="article" />
-<meta property="og:image" content="https://carnets.fr.eu.org/images/ascreen.jpg" />
-<meta property="og:url" content="https://carnets.fr.eu.org/" />
-<link href="https://carnets.fr.eu.org/" rel="canonical">
-<link href="css/styles.css" rel="stylesheet" type="text/css" media="all">
-<link href="https://fonts.googleapis.com/css?family=Ubuntu:regular,bold" rel="stylesheet" type="text/css">
-<!--[if lt IE 9]>
-<script src="js/html5.js"></script>
-<script src="js/IE9.js"></script>
-<![endif]-->
-<script src="https://analytics.ahrefs.com/analytics.js" data-key="JgJq8dhRqtrq8V7HItu10g" async></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paroisse Saint-Joseph — Accueil</title>
+  <meta name="description" content="Site officiel de la paroisse : horaires des messes, vie paroissiale, sacrements et contact.">
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --primary: #1f3a5f;     /* Bleu marial sobre */
+      --accent: #b08d57;      /* Or discret */
+      --text: #2b2b2b;
+      --muted: #666666;
+      --border: #e6e0d6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* En-tête et navigation */
+    header {
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 2.5rem 1.5rem 1.5rem;
+      text-align: center;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .cross {
+      font-size: 1.6rem;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+      display: block;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: normal;
+      letter-spacing: 0.03em;
+    }
+
+    header p {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.95rem;
+      color: #dbe3ee;
+      margin-top: 0.4rem;
+    }
+
+    nav {
+      margin-top: 1.5rem;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.95rem;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      padding-bottom: 0.2rem;
+      border-bottom: 2px solid transparent;
+      transition: border-color 0.2s;
+    }
+
+    nav a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    /* Contenu principal */
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 1.55rem;
+      font-weight: normal;
+      margin-bottom: 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      padding: 1.75rem;
+      border-radius: 4px;
+    }
+
+    .hero-quote {
+      font-style: italic;
+      color: var(--primary);
+      margin-top: 1rem;
+      font-size: 1.05rem;
+    }
+
+    /* Grilles de cartes */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 1.25rem;
+    }
+
+    .card h3 {
+      color: var(--primary);
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p, .card li {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .card ul {
+      list-style: none;
+      margin-top: 0.5rem;
+    }
+
+    .card li {
+      padding: 0.3rem 0;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .card li:last-child {
+      border-bottom: none;
+    }
+
+    .date-tag {
+      display: inline-block;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+    }
+
+    /* Bouton */
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.6rem 1.2rem;
+      background-color: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.9rem;
+      border-radius: 3px;
+    }
+
+    .btn:hover {
+      background-color: #162a45;
+    }
+
+    /* Pied de page */
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      background-color: #f0ece5;
+      color: var(--muted);
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
 </head>
 <body>
-<div id="headerwrap">
-  <header id="mainheader" class="bodywidth clear"> <img src="images/logo.png" alt="Carnets de réflexion" class="logo">
-    <hgroup id="websitetitle">
-      <div id="websitetitle1"><span class="bold">Carnets</span> de réflexion</div>
-      <div id="websitetitle2">D'abord réfléchir, ensuite agir</div>
-    </hgroup>
+
+  <header>
+    <span class="cross" aria-hidden="true">✝</span>
+    <h1>Paroisse Saint-Joseph</h1>
+    <p>Communauté catholique • Diocèse de [Votre diocèse]</p>
     <nav>
-      <ul>
-        <li><a href="/">Accueil</a></li>
-        <li><a href="apropos">A propos</a></li>
-        <li><a href="articles">Articles</a></li>
-        <li><a href="contact">📧</a></li>
-      </ul>
+      <a href="#accueil">Accueil</a>
+      <a href="#horaires">Horaires</a>
+      <a href="#actualites">Actualités</a>
+      <a href="#sacrements">Sacrements</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
-</div>
-<aside id="introduction" class="bodywidth clear">
-  <div id="introleft">
-    <div id="introtheme">Bienvenue sur <span class="blue">les Carnets</span></div>
-    <p>Mes <b><span class="blue">« Carnets de réflexion »</span></b> sont un blog d'expression personnelle où je consigne des pensées et des analyses sur l'évolution du monde contemporain. Les articles abordent une variété de sujets autour du catholicisme contemporain, les réseaux de pouvoir du progressisme, les attaques de la gauche médiatique contre la liberté d'expression etc.</p>
-    <p><a href="apropos" class="findoutmore">A propos du blog</a></p>
-  </div>
-  <blockquote id="introquote">
-    <p>Nous savons qu'ils mentent. Ils savent qu'ils mentent. Ils savent que nous savons qu'ils mentent. Nous savons qu'ils savent que nous savons qu'ils mentent. Et pourtant, ils persistent à mentir.</p>
-    <p class="quotename">Soljenitsyne, <span class="bold">Prix Nobel de littérature</span></p>
-  </blockquote>
-</aside>
-<div id="maincontent" class="bodywidth clear">
-  <div id="aboutleft">
 
-	<h1>Blog dissident de réinformation</h1>
-
-	<p>L'actualité du moment n'est pas toujours captivante, mais ne peut pas être éludée. Vous savez que j'aime en parler dans mes <b><span class="blue">« Carnets de réflexion »</span></b>, toutefois je publie aussi des articles de fond sur les sujets qui me tiennent à coeur.</p>
-
-	<p><a href="1837" title="Déroulement de la messe, douze questions que tout fidèle se pose">
-	<h2>Déroulement de la messe, douze questions</h2>
-	</a></p>
-	<p>Assister à la messe chaque dimanche ne dispense personne de s'interroger sur la justesse des gestes accomplis. Dans une France déchristianisée où, comme le rappellent les <a href="articles" title="Articles de réinformation des « Carnets de réflexion »">articles de réinformation</a> de ce blog, <a href="6523" title="Les catholiques, une minorité en France">les catholiques sont devenus une minorité</a>, beaucoup de fidèles n'ont jamais reçu de véritable catéchèse liturgique.</p>
-
-	<p><a href="1837" title="Déroulement de la messe, douze questions que tout fidèle se pose"><img src="images/foi.jpg" alt="Déroulement de la messe, douze questions que tout fidèle se pose" width="100%"></a><br /><em>Déroulement de la messe, douze questions que tout fidèle se pose</em></p>
-
-	<p><a href="8951" title="Laïques consacrées,  ces « sœurs » qui n'en sont pas">
-	<h2>Laïques consacrées,  ces « sœurs » qui n'en sont pas</h2>
-	</a></p>
-	<p>Dans de nombreuses communautés, nouvelles ou d'inspiration traditionnelle, évoluent des femmes qui portent la jupe longue, le voile blanc des postulantes ou le voile noir des professes, vivent en communauté, récitent l'office et se présentent, dans le langage courant, comme « sœur » telle ou « novice ». Or, au regard du droit canonique, beaucoup de ces femmes ne sont pas des religieuses.</p>
-
-	<p><a href="8951" title="Laïques consacrées,  ces « sœurs » qui n'en sont pas"><img src="images/soeurs.jpg" alt="Laïques consacrées,  ces « sœurs » qui n'en sont pas" width="100%"></a><br /><em>Laïques consacrées,  ces « sœurs » qui n'en sont pas</em></p>
-
-	<p><a href="2963" title="Vos estis lux mundi, la procédure canonique contre les abus et ses limites">
-	<h2>La procédure canonique Vos estis lux mundi</h2>
-	</a></p>
-	<p>Le 7 mai 2019, au lendemain du sommet mondial de février 2019 consacré à la protection des mineurs, <a href="1968" title="Le pape François">le pape François</a> promulguait la lettre apostolique en forme de motu proprio « Vos estis lux mundi », « Vous êtes la lumière du monde » (Mt 5, 14). Ce texte répondait à une crise majeure : les affaires de Mgr McCarrick aux États-Unis, les dérives au Chili, et le sentiment, après l'enquête de <a href="5438" title="La CIASE, dérive idéologique">la CIASE</a> en France, que l'Église se jugeait elle-même sans transparence.</p>
-
-	<p><a href="2963" title="Vos estis lux mundi, la procédure canonique contre les abus et ses limites"><img src="images/procedure-vaticane.jpg" alt="Vos estis lux mundi, la procédure canonique contre les abus et ses limites" width="100%"></a><br /><em>Vos estis lux mundi, la procédure canonique contre les abus et ses limites</em></p>
-
-	<p><a href="2478" title="L'Église catholique et la tentation concordataire">
-	<h2>L'Église catholique et la tentation concordataire</h2>
-	</a></p>
-	<p>Depuis le baptème de Clovis en 496 jusqu'à la signature du Concordat de 1801 avec Napoléon, une tentation n'a jamais cessé de hanter l'Église de France : celle de troquer la parole de vérité contre une place à la table du pouvoir. Cette tentation concordataire consiste, pour les évêques et au nom de la bienséance, à sauvegarder leurs honneurs et leur droit de cité dans ce qui relève du <a href="4367" title="Catholicisme et débat public">catholicisme dans le débat public</a> en adoucissant, voire en tuant, la dimension prophétique de leur ministère.</p>
-
-	<p><a href="2478" title="L'Église catholique et la tentation concordataire"><img src="images/eglisedefrance.jpg" alt="L'Église catholique et la tentation concordataire" width="100%"></a><br /><em>L'Église catholique et la tentation concordataire, un problème très ancien</em></p>
-
-	<p><a href="5132" title="Écouter avant d'annoncer la Parole de Dieu">
-	<h2>Écouter avant d'annoncer la Parole de Dieu</h2>
-	</a></p>
-	<p>Une paroisse qui veut annoncer la Parole commence rarement par parler. Elle commence par écouter. C'est une évidence que la pratique missionnaire redécouvre depuis quelques années, à l'image des communautés inspirées par la méthode des mouvements d'Action catholique du « voir-juger-agir » ou par les communautés ecclésiales de base : avant de réorganiser la messe ou de lancer un groupe de prière, il faut savoir ce que vivent, pensent et attendent les gens qui habitent le territoire.</p>
-
-	<p><a href="5132" title="Écouter avant d'annoncer la Parole de Dieu"><img src="images/ecouter.jpg" alt="Écouter avant d'annoncer la Parole de Dieu" width="100%"></a><br /><em>Écouter avant d'annoncer la Parole de Dieu</em></p>
-
-	<p><a href="1659" title="La pédagogie des étapes intermédiaires en paroisse">
-	<h2>La pédagogie des étapes intermédiaires en paroisse</h2>
-	</a></p>
-	<p>Les sanctuaires d'autrefois avaient un porche surélevé, mais toujours des marches : plusieurs, régulières, accessibles, taillées pour que chacun monte à son rythme. C'est une image exacte de la vie chrétienne. On ne gravit pas d'un seul pas le seuil de la foi, et surtout, la messe n'est pas la première marche.</p>
-
-	<p><a href="1659" title="La pédagogie des étapes intermédiaires en paroisse"><img src="images/etapes.jpg" alt="La pédagogie des étapes intermédiaires en paroisse" width="100%"></a><br /><em>La pédagogie des étapes intermédiaires en paroisse</em></p>
-
-	<p><a href="1576" title="Demander le baptême quand on n'a pas les mots de la foi">
-	<h2>Demander le baptême quand on n'a pas les mots de la foi</h2>
-	</a></p>
-	<p>Il existe une épreuve dont on parle peu dans nos paroisses, parce qu'elle arrive du côté de gens discrets : le coût de demander le baptême quand on n'a pas les mots de la foi. Frapper à la sacristie pour dire « je voudrais être baptisée », c'est un acte immense. Mais c'est aussi un acte social difficile, presque acrobatique, pour quelqu'un qui n'a jamais appris à parler l'Église, qui ignore <a href="6742" title="S'agenouiller à la messe">quand s'agenouiller</a>, comment s'adresser à un prêtre, quels mots employer sans paraître ridicule.</p>
-
-	<p><a href="1576" title="Demander le baptême quand on n'a pas les mots de la foi"><img src="images/bapteme.jpg" alt="Demander le baptême quand on n'a pas les mots de la foi" width="100%"></a><br /><em>Demander le baptême quand on n'a pas les mots de la foi</em></p>
-
-	<p><a href="9824" title="L'amitié et le service, colonne vertébrale de l'accompagnement en paroisse">
-	<h2>L'amitié et le service, colonne vertébrale de l'accompagnement en paroisse</h2>
-	</a></p>
-	<p>Une paroisse qui accueille vraiment peut apprendre en quelques années une chose qu'aucun séminaire n'enseigne : l'accompagnement des chercheurs de Dieu n'est pas un créneau dans un agenda. La colonne vertébrale de l'accompagnement en paroisse, c'est l'amitié. Bien avant les dossiers, les groupes et les plannings.</p>
-
-	<p><a href="9824" title="L'amitié et le service, colonne vertébrale de l'accompagnement en paroisse"><img src="images/amitie.jpg" alt="L'amitié et le service, colonne vertébrale de l'accompagnement en paroisse" width="100%"></a><br /><em>L'amitié et le service, colonne vertébrale de l'accompagnement en paroisse</em></p>
-
-	<p><a href="9751" title="Ce que le prêtre doit travailler en lui-même pour accueillir les catéchumènes">
-	<h2>Ce que le prêtre doit travailler en lui-même pour accueillir les catéchumènes</h2>
-	</a></p>
-	<p>Les méthodes pastorales, les groupes, les étapes intermédiaires ne suffisent pas s'il n'y a pas, chez celui qui accueille, un travail intérieur. Car l'accueil des catéchumènes n'est pas d'abord une technique : c'est un état spirituel. Dans un contexte où être <a href="6523" title="Le catholique pratiquant en France">un catholique pratiquant en France</a> ne se transmet plus spontanément, ce sont des femmes et des hommes fragiles, souvent bouleversés, qui frappent à la porte de l'Église, et c'est le prêtre, ou le laïc accompagnateur, qui les reçoit.</p>
-
-	<p><a href="9751" title="Ce que le prêtre doit travailler en lui-même pour accueillir les catéchumènes"><img src="images/pretre.jpg" alt="Ce que le prêtre doit travailler en lui-même pour accueillir les catéchumènes" width="100%"></a><br /><em>Ce que le prêtre doit travailler en lui-même pour accueillir les catéchumènes</em></p>
-
-	<p><a href="2786" title="L'Opus Dei et le pape Léon XIV, l'heure du discernement">
-	<h2>L'Opus Dei et le pape Léon XIV, l'heure du discernement</h2>
-	</a></p>
-	<p>La mi-novembre 2026 a remis l'Opus Dei au centre de l'actualité vaticane. Gareth Gore, journaliste britannique d'investigation et auteur d'une enquête consacrée à la prélature, a publié sur les réseaux sociaux ce qu'il affirme avoir entendu du pape Léon XIV lui-même lors de leur audience privée. Publiée huit mois après les faits, cette révélation relance certaines questions que se peuvent se poser les catholiques sur l'Opus Dei.</p>
-
-	<p><a href="2786" title="L'Opus Dei et le pape Léon XIV, l'heure du discernement"><img src="images/gareth-gore.jpg" alt="L'Opus Dei et le pape Léon XIV, l'heure du discernement" width="100%"></a><br /><em>L'Opus Dei et le pape Léon XIV, l'heure du discernement</em></p>
-
-	<p><a href="6537" title="La Légion du Christ, une audace apostolique">
-	<h2>La Légion du Christ, une audace apostolique</h2>
-	</a></p>
-	<p>Peu de fondations religieuses du XXe siècle ont connu un essor aussi rapide que la Légion du Christ. Née au Mexique en 1941, cette congrégation cléricale de droit pontifical s'est développée à partir d'un petit groupe d'adolescents jusqu'à devenir une des familles religieuses les plus dynamiques de l'Église catholique, présente sur les cinq continents.</p>
-
-	<p><a href="6537" title="La Légion du Christ, une audace apostolique"><img src="images/regnum-christi.png" alt="La Légion du Christ, une audace apostolique" width="100%"></a><br /><br /><em>La Légion du Christ, une audace apostolique</em></p>
-
-	<p><a href="2159" title="Le lobby gay dans l'Église catholique, enquête sur une réalité dérangeante">
-	<h2>Le lobby gay dans l'Église catholique, enquête sur une réalité dérangeante</h2>
-	</a></p>
-	<p>Existe-t-il un lobby gay au sein de l'Église catholique ? La question n'est plus le monopole des pamphlets anticléricaux : elle a été posée, avec le même mot, par des journalistes d'enquête, par un sociologue lui-même homosexuel, et surtout par le pape François lui-même. Le blog <a href="/" title="« Carnets de réflexion »">« Carnets de réflexion »</a> se devait d'aborder le thème, mais parce qu'un chrétien n'a pas le droit de regarder ailleurs quand l'Église est menacée.</p>
-
-	<p><a href="2159" title="Le lobby gay dans l'Église catholique, enquête sur une réalité dérangeante"><img src="images/secrets.jpg" alt="Le lobby gay dans l'Église catholique, enquête sur une réalité dérangeante" width="100%"></a><br /><em>Le lobby gay dans l'Église catholique, enquête sur une réalité dérangeante</em></p>
-
-	<p><a href="3859" title="Le temps de l'Avent 2026, comment se préparer ?">
-	<h2>Le temps de l'Avent 2026, comment se préparer ?</h2>
-	</a></p>
-	<p>Les vitrines et les publicités installent Noël depuis la Toussaint ; l'Église, elle, ne se presse pas. Elle prend quatre semaines pour attendre : c'est le temps de l'Avent 2026, qui débutera le dimanche 29 novembre et s'achèvera le 24 décembre au soir, à la veillée de la messe de minuit. Combien de dimanches compte l'Avent ? 4.</p>
-
-	<p><a href="3859" title="Le temps de l'Avent 2026, comment se préparer ?"><img src="images/genuflexion.png" alt="Le temps de l'Avent 2026, comment se préparer ?" width="100%"></a><br /><em>Le temps de l'Avent 2026, comment se préparer ?</em></p>
-
-	<p><a href="2184" title="noauthority.social, un refuge d'expression libre sur Mastodon">
-	<h2>noauthority.social, un refuge d'expression libre sur Mastodon</h2>
-	</a></p>
-	<p>On croit souvent, en quittant les grands réseaux commerciaux, que le Fediverse est un territoire de liberté. L'expérience enseigne vite le contraire. Mastodon, réseau décentralisé organisé en serveurs indépendants reliés par le protocole ActivityPub, reproduit dans le numérique la sociologie de ses occupants : une partie des instances francophones est occupée idéologiquement, et la modération cache une censure.</p>
-
-	<p><a href="2184" title="noauthority.social, un refuge d'expression libre sur Mastodon"><img src="images/nas.jpg" alt="noauthority.social, un refuge d'expression libre sur Mastodon" width="100%"></a><br /><em>noauthority.social, un refuge d'expression libre sur Mastodon</em></p>
-
-	<p><a href="2146" title="L'« extrémisme violent nihiliste » : la menace de The Com arrive en France">
-	<h2>L'« extrémisme violent nihiliste » : la menace de The Com arrive en France</h2>
-	</a></p>
-	<p>L'affaire a fait la une du Monde : deux adolescents, arrêtés après un signalement du FBI aux autorités françaises, projetaient d'attaquer le siège de La France insoumise. Aussitôt, le récit officiel s'est mis en marche : « extrême droite », « droite radicale », LFI n'a plus parlé que de cela pendant vingt-quatre heures, Jean-Luc Mélenchon allant jusqu'à imputer la responsabilité à CNews, à BFM, à RMC et aux députés « suprémacistes macronistes », comme il l'a lui-même écrit dans son tweet.</p>
-
-	<p><a href="2146" title="L'« extrémisme violent nihiliste » : la menace de The Com arrive en France"><img src="images/nve.jpg" alt="L'« extrémisme violent nihiliste » : la menace de The Com arrive en France" width="100%"></a><br /><em>L'« extrémisme violent nihiliste » : la menace de The Com arrive en France</em></p>
-
-	<p><a href="1861" title="J'ai vu « Naza » sur la machine de mort de Gaza">
-	<h2>J'ai vu « Naza » sur la machine de mort de Gaza</h2>
-	</a></p>
-	<p>« Naza », de Yuval Abraham et Rachel Szor, était partout dans les débats depuis sa sortie en salles en octobre, et presque nulle part dans les émissions. Je suis catholique, et j'assume le mot qui me vaut tant de procès d'intention : anti-sioniste. Je n'ai pas vu ce film parce qu'il conforte mes convictions ou par besoin d'écrire un nouvel article sur le blog <a href="/" title="« Carnets de réflexion »">« Carnets de réflexion »</a>, mais parce qu'un chrétien n'a pas le droit de regarder ailleurs.</p>
-
-	<p><a href="1861" title="J'ai vu « Naza » sur la machine de mort de Gaza"><img src="images/naza.jpg" alt="J'ai vu « Naza » sur la machine de mort de Gaza" width="70%"></a><br /><em>J'ai vu « Naza » sur la machine de mort de Gaza</em></p>
-
-	<p><a href="3592" title="La résistance chrétienne au Liban de 1958 à 2026">
-	<h2>La résistance chrétienne au Liban de 1958 à 2026</h2>
-	</a></p>
-	<p>Au Levant subsiste un pays de montagnes et de cèdres où les chrétiens ne sont pas une relique mais une composante fondatrice de l'État : le seul du Proche-Orient dont la présidence revient, par convention, à un chrétien maronite. Cette singularité a un prix : depuis trois quarts de siècle, les chrétiens du Liban vivent en résistance, pour rester eux-mêmes sur leur terre.</p>
-
-	<p><a href="3592" title="La résistance chrétienne au Liban de 1958 à 2026"><img src="images/liban.png" alt="La résistance chrétienne au Liban de 1958 à 2026" width="100%"></a><br /><em>La résistance chrétienne au Liban de 1958 à 2026</em></p>
-
-	<p><a href="4367" title="Catholicisme et débat public, la voix des catholiques observants">
-	<h2>Catholicisme et débat public, la voix des catholiques observants</h2>
-	</a></p>
-	<p>Le catholicisme français vit un paradoxe éclairant : jamais il n'a été aussi minoritaire dans la société, et jamais il n'a autant occupé le débat public en France. La visite apostolique du pape Léon XIV, du 25 au 28 septembre 2026, en a apporté la démonstration éclatante. Pendant quatre jours, de Paris à Lourdes puis à Metz, le souverain pontife a rassemblé des centaines de milliers de fidèles, attiré les caméras du monde entier et fait converger vers lui presque toute la classe politique.</p>
-
-	<p><a href="4367" title="Catholicisme et débat public, la voix des catholiques observants"><img src="images/genuflexion.png" alt="Catholicisme et débat public, la voix des catholiques observants" width="100%"></a><br /><em>Catholicisme et débat public, la voix des catholiques observants</em></p>
-
-	<p><a href="9348" title="L'Avertissement de Garabandal et son actualité, un message pour notre temps">
-	<h2>L'Avertissement de Garabandal et son actualité, un message pour notre temps</h2>
-	</a></p>
-	<p>Dans le paysage des apparitions mariales contemporaines, Garabandal occupe une place à part. Ce petit village des montagnes cantabriques, situé au nord de l'Espagne, a été le théâtre d'événements surnaturels entre 1961 et 1965, où quatre jeunes filles affirmaient voir la Vierge Marie. Parmi les messages transmis, trois événements majeurs ont été annoncés : l'Avertissement, le Grand Miracle et le Grand Châtiment.</p>
-
-	<p><a href="9348" title="L'Avertissement de Garabandal et son actualité, un message pour notre temps"><img src="images/garabandal.jpg" alt="L'Avertissement de Garabandal et son actualité, un message pour notre temps" width="100%"></a><br /><em>L'Avertissement de Garabandal et son actualité, un message pour notre temps</em></p>
-
-	<p><a href="2769" title="La guerre informationnelle du Karabakh (2020-2021) menée par l'Azerbaïdjan">
-	<h2>La guerre informationnelle du Karabakh (2020-2021) menée par l'Azerbaïdjan</h2>
-	</a></p>
-	<p>En 2020-2021, l'Azerbaïdjan a mené contre les Arméniens une opération de guerre informationnelle, conduite jusque dans le débat public français, à coups d'officines, de faux comptes et de campagnes coordonnées. Ce que Bakou n'a pas pu obtenir par les seules armes, il l'a poursuivi par la propagande. Au coeur de la manipulation, l'Observatoire virtuel des droits de l'homme et de la démocratie (OVHDH).</p>
-
-	<p><a href="2769" title="La guerre informationnelle du Karabakh (2020-2021) menée par l'Azerbaïdjan"><img src="images/astroturf.png" alt="La guerre informationnelle du Karabakh (2020-2021) menée par l'Azerbaïdjan" width="100%"></a><br /><em>La guerre informationnelle du Karabakh (2020-2021) menée par l'Azerbaïdjan</em></p>
-
-	<p><a href="7365" title="La mort de Quentin Deranque, un crime toujours impuni">
-	<h2>La mort de Quentin Deranque, un crime toujours impuni</h2>
-	</a></p>
-	<p>Dans une nouvelle enquête publiée sur Boulevard Voltaire, le journaliste Jean Bexon revient sur l'affaire qui a bouleversé la droite nationale : la mort de Quentin Deranque, lynché sauvagement par un groupe d'antifas cagoulés. Grâce à des sources croisées et à des documents inédits, Bexon démontre que cette affaire n'a jamais été correctement instruite, que les liens entre les suspects et La France insoumise sont bien plus étroits que ce que la version officielle a voulu laisser croire, et que la gauche médiatico-judiciaire a tout fait pour étouffer l'affaire.</p>
-
-	<p><a href="7365" title="La mort de Quentin Deranque, un crime toujours impuni"><img src="images/violenceantifa.jpg" alt="La mort de Quentin Deranque, un crime toujours impuni" width="100%"></a><br /><em>La mort de Quentin Deranque, un crime toujours impuni</em></p>
-
-	<p><a href="4312" title="Jean-Frédéric Poisson, le catholicisme au cœur du combat politique">
-        <h2>Jean-Frédéric Poisson, le catholicisme au cœur du combat politique</h2>
-        </a></p>
-      <p>Dans une France en pleine <a href="4251" title="La déchristianisation">déchristianisation</a>, Jean-Frédéric Poisson incarne une figure singulière : celle d'un homme politique qui assume pleinement l'ancrage catholique de son engagement. Avocat de formation, ancien député des Yvelines, il a consacré sa carrière à défendre une vision nourrie par la doctrine sociale de l'Église.</p>
-
-	<p><a href="4312" title="Jean-Frédéric Poisson, le catholicisme au cœur du combat politique"><img src="images/jf-poisson.jpg" alt="Jean-Frédéric Poisson, le catholicisme au cœur du combat politique" width="100%"></a><br /><em>Jean-Frédéric Poisson, le catholicisme au cœur du combat politique</em></p>
-
-	<p><a href="5243" title="L'engagement dans la LVF, une croisade contre le communisme">
-	<h2>L'engagement dans la LVF, une croisade contre le communisme</h2>
-	</a></p>
-	<p>Entre 1941 et 1944, environ 6 000 à 7 000 Français s'engagent dans la Légion des volontaires français contre le bolchevisme (LVF), officiellement le 638e régiment d'infanterie de la Wehrmacht, pour participer à la croisade européenne de défense de la civilisation occidentale et chrétienne contre le communisme. On les retrouve dans des combats principalement devant Moscou à l'hiver 1941-1942, puis dans les luttes contre les rouges en Biélorussie.</p>
-
-	<p><a href="5243" title="L'engagement dans la LVF, une croisade contre le communisme"><img src="images/main-rouge.jpg" alt="L'engagement dans la LVF, une croisade contre le communisme" width="100%"></a><br /><em>L'engagement dans la LVF, une croisade contre le communisme</em></p>
-
-	<p><a href="5832" title="Douguine, ou le chaos vendu comme tradition">
-	<h2>Douguine, ou le chaos vendu comme tradition</h2>
-	</a></p>
-	<p>La série d'articles s'achève où elle devait mener : chez l'homme qui incarne aujourd'hui le pont décrit dans le <a href="7423" title="Le pont secret entre discordianisme et traditionalisme">pont secret entre discordianisme et traditionalisme</a>, et qui met en pratique, à l'échelle géopolitique, la méthode exposée dans nos articles sur le <a href="8325" title="Le discordianisme, une religion déguisée en plaisanterie">discordianisme comme religion déguisée en plaisanterie</a> et sur l'art de <a href="8749" title="Tromper sans mentir, l'humour au troisième degré comme arme politique">tromper sans mentir par l'humour au troisième degré</a>.</p>
-
-	<p><a href="5832" title="Douguine, ou le chaos vendu comme tradition"><img src="images/chiassidence.jpg" alt="Douguine, ou le chaos vendu comme tradition" width="100%"></a><br /><em>Douguine, ou le chaos vendu comme tradition</em></p>
-
-	<p><a href="6751" title="Guénon et la « bonne maçonnerie », anatomie d'une infiltration">
-	<h2>Guénon et la « bonne maçonnerie », anatomie d'une infiltration</h2>
-	</a></p>
-	<p>Ce quatrième volet descend au niveau biographique : comment la méthode fonctionne quand elle est appliquée à un milieu réel, le catholicisme français du début du vingtième siècle, par l'homme qui en est devenu la référence, René Guénon.</p>
-
-	<p><a href="6751" title="Guénon et la « bonne maçonnerie », anatomie d'une infiltration"><img src="images/chiassidence.jpg" alt="Guénon et la « bonne maçonnerie », anatomie d'une infiltration" width="100%"></a><br /><em>Guénon et la « bonne maçonnerie », anatomie d'une infiltration</em></p>
-
-	<p><a href="7423" title="Le pont secret entre discordianisme et traditionalisme">
-	<h2>Le pont secret entre discordianisme et traditionalisme</h2>
-	</a></p>
-	<p>Comment le culte du chaos, qui moque toutes les hiérarchies, peut-il converger avec le traditionalisme, qui voue un culte à l'ordre primordial ? C'est pourtant l'hypothèse que ce troisième article va dérouler : deux apparences opposées, une même matrice.</p>
-
-	<p><a href="7423" title="Le pont secret entre discordianisme et traditionalisme"><img src="images/chiassidence.jpg" alt="Le pont secret entre discordianisme et traditionalisme" width="100%"></a><br /><em>Le pont secret entre discordianisme et traditionalisme</em></p>
-
-	<p><a href="8749" title="Tromper sans mentir, l'humour au troisième degré comme arme politique">
-	<h2>Tromper sans mentir, l'humour au troisième degré comme arme politique</h2>
-	</a></p>
-	<p>Dans le <a href="8325" title="Le discordianisme, une religion déguisée en plaisanterie">premier article</a>, nous avons présenté le discordianisme comme une religion du renversement, dont le mythe fondateur est la pomme d'or d'Éris et la figure tutélaire le bouffon. Restait à comprendre la mécanique.</p>
-
-	<p><a href="8749" title="Le discordianisme, une religion déguisée en plaisanterie"><img src="images/chiassidence.jpg" alt="Tromper sans mentir, l'humour au troisième degré comme arme politique" width="100%"></a><br /><em>Tromper sans mentir, l'humour au troisième degré comme arme politique</em></p>
-
-	<p><a href="8325" title="Le discordianisme, une religion déguisée en plaisanterie">
-	<h2>Le discordianisme, une religion déguisée en plaisanterie</h2>
-	</a></p>
-	<p>Il existe une religion que presque personne ne prend au sérieux, et c'est précisément ainsi qu'elle fonctionne. Le discordianisme se présente comme un canular ésotérique, une blague de plus en plus savante sur les religions en général. Ses propres fondateurs ont théorisé ce malentendu.</p>
-
-	<p><a href="8325" title="Le discordianisme, une religion déguisée en plaisanterie"><img src="images/chiassidence.jpg" alt="Le discordianisme, une religion déguisée en plaisanterie" width="100%"></a><br /><em>Le discordianisme, une religion déguisée en plaisanterie</em></p>
-
-	<p><a href="6971" title="L'affaire Cannelle Dancel">
-	<h2>L'affaire Cannelle Dancel</h2>
-	</a></p>
-	<p>On se souvient qu'2021, Alain Soral a fui la France pour la Suisse, bénéficiant de son statut de bi-national franco-suisse et avec l'idée qu'il pouvait poursuivre une vie d'activiste politique et d'essayiste à soixante ans dans la région de Lausanne. En Suisse, il s'était refait une légende : un des fondateurs de la dissidence, très actif sur les réseaux sociaux et sur son site web alain-soral.com, bref l'homme libre qu'il prétend avoir toujours été.</p>
-
-	<p><a href="6971" title="L'affaire Cannelle Dancel"><img src="images/dissidence-moebius.jpg" alt="L'affaire Cannelle Dancel" width="100%"></a><br /><em>L'affaire Cannelle Dancel</em></p>
-
-	<p><a href="8359" title="La Ligue des Paladins, une internationale souverainiste sous tutelle russe">
-	<h2>La Ligue des Paladins, une internationale souverainiste sous tutelle russe</h2>
-	</a></p>
-	<p>Le 12 septembre 2025, dans le palais Mariinsky de Saint-Pétersbourg, siège de l'Assemblée législative de la ville, s'est tenu le congrès fondateur de la « Ligue internationale souverainiste », plus connue sous le nom de « Ligue des Paladins » ou, dans sa dénomination russe, « Ligue internationale des anti-globalistes ». Derrière ce nom à consonance chevaleresque se cache un projet ambitieux : fédérer les mouvements nationalistes, identitaires et traditionalistes du monde entier sous la houlette d'un homme, l'oligarque russe Konstantin Malofeev.</p>
-
-	<p><a href="8359" title="La Ligue des Paladins, une internationale souverainiste sous tutelle russe"><img src="images/ligue-des-paladins.jpg" alt="La Ligue des Paladins, une internationale souverainiste sous tutelle russe" width="100%"></a><br /><em>La Ligue des Paladins, une internationale souverainiste sous tutelle russe</em></p>
-
-	<p><a href="9458" title="Douguine, le chaos et les rabbins">
-	<h2>Douguine, le chaos et les rabbins</h2>
-	</a></p>
-	<p>Dans les livraisons de « Bouchet Double » (2024-2026) de Monsieur K et Gregor Ovitch, la personnalité d'Alexandre Douguine ainsi que son entourage sont mis en avant pour expliquer la « douille » que constitue la dissidence francophone. Le philosophe eurasiste, cerveau de Poutine, y apparaît sous un jour obscur : l'apôtre d'une subversion à l'échelle du monde, côtoyant rabbins hassidiques, monarchistes orthodoxes et agitateurs israéliens.</p>
-
-	<p><a href="9458" title="Douguine, le chaos et les rabbins"><img src="images/eurasisme.jpg" alt="Douguine, le chaos et les rabbins" width="100%"></a><br /><em>Douguine, le chaos et les rabbins</em></p>
-
-	<p><a href="1853" title="Les émeutes du 17 octobre 2026, une opération médiatique">
-	<h2>Les émeutes du 17 octobre 2026, une opération médiatique</h2>
-	</a></p>
-	<p>Revenons sur les causes profondes des événements du 17 octobre, les manifestations lycéennes devenues émeutes, puis leur contamination en Italie, en Belgique et ailleurs en Europe. Le mouvement a changé de nature et changé de recrutement par rapport aux précédentes contestations. Le rendez-vous du 17 octobre relevait d'une coproduction médiatique, tout cela est très téléphoné. La révolte n'était pas seulement spontanée : elle était, au moins en partie, un spectacle organisé.</p>
-
-	<p><a href="1853" title="Les émeutes du 17 octobre 2026, une opération médiatique"><img src="images/dissidence-moebius.jpg" alt="Les émeutes du 17 octobre 2026, une opération médiatique" width="100%"></a><br /><em>Les émeutes du 17 octobre 2026, une opération médiatique</em></p>
-
-	<p><a href="8926" title="Donald Trump et Kosher Nostra, la mafia juive américaine">
-	<h2>Donald Trump et Kosher Nostra, la mafia juive américaine</h2>
-	</a></p>
-	<p>Dans le paysage du commentaire critique et de l'analyse politique indépendante, la trajectoire de Donald Trump suscite une fascination constante. Une large partie de la dissidence (notamment sous l'impulsion de figures nord-américaines comme Alexis Cossette-Trudel ou de certains mouvements partisans de la grille de lecture QAnon) a présenté l'ancien et actuel président américain comme un héros solitaire.</p>
-
-	<p><a href="8926" title="Donald Trump et Kosher Nostra, la mafia juive américaine"><img src="images/roy-cohn.png" alt="Donald Trump et Kosher Nostra, la mafia juive américaine" width="100%"></a><br /><em>Donald Trump en compagnie de Roy Cohn, avocat new-yorkais de Kosher Nostra</em></p>
-
-	<p><a href="8735" title="L'exil tunisien d'Alain Soral et son mystérieux amant antiquaire">
-	<h2>L'exil tunisien d'Alain Soral et son mystérieux amant antiquaire</h2>
-	</a></p>
-	<p>Dans le petit théâtre de la dissidence, les rebondissements ne manquent jamais. Mais cette fois-ci, dépassons pour une fois le cadre du débat d'idées pour évoquer les derniers ragots de la dissidence. Alors qu'Alain Soral, essayiste et fondateur d'Égalité & Réconciliation jurait à ses fidèles qu'il s'installait durablement sur le sol russe pour fuir les poursuites judiciaires françaises, la réalité s'avère bien différente et beaucoup plus croustillante.</p>
-
-	<p><a href="8735" title="L'exil tunisien d'Alain Soral et son mystérieux amant antiquaire"><img src="images/dissidence-moebius.jpg" alt="L'exil tunisien d'Alain Soral et son mystérieux amant antiquaire" width="100%"></a><br /><em>L'exil tunisien d'Alain Soral et son mystérieux amant antiquaire</em></p>
-
-	<p><a href="5236" title="Iouri Rochka : itinéraire d'un dissident">
-	<h2>Iouri Rochka : itinéraire d'un dissident</h2>
-	</a></p>
-	<p>Anticommuniste moldave avec la foi chrétienne pour étendard, Iouri Rochka a rompu avec le douguinisme. Dissident condamné et pourchassé en 2024 à quelques mois du référendum sur l'adhésion de la Moldavie à l'Union européenne qu'il appelait à combattre, il est aujourd'hui aux côtés de Monsieur K et de Gregor Ovitch dans la lutte contre le sionisme et le judaïsme politique.</p>
-
-	<p><a href="5236" title="Iouri Rochka : itinéraire d'un dissident"><img src="images/censure.jpg" alt="Iouri Rochka : itinéraire d'un dissident" width="100%"></a><br /><em>Iouri Rochka : itinéraire d'un dissident</em></p>
-
-	<p><a href="2459" title="L'Arménie, une petite nation, une immense Histoire">
-	<h2>L'Arménie, une petite nation, une immense Histoire</h2>
-	</a></p>
-	<p>Sur les hauts plateaux du Caucase, entre la mer Noire et la mer Caspienne, se niche un petit pays de moins de trois millions d'habitants, sans accès à la mer, encerclé de voisins hostiles. Et pourtant, l'Arménie est une immense nation de par son Histoire, ses traditions et ses habitants : premier royaume chrétien de l'histoire, gardienne d'un alphabet millénaire, bâtisseuse de cathédrales dans les montagnes.</p>
-
-	<p><a href="2459" title="L'Arménie, une petite nation, une immense Histoire"><img src="images/mont-ararat.jpg" alt="L'Arménie, une petite nation, une immense Histoire" width="100%"></a><br /><em>L'Arménie, une petite nation, une immense Histoire</em></p>
-
-	<p><a href="4251" title="Liturgie, génuflexion, déchristianisation et guerres liturgiques">
-	<h2>Liturgie, génuflexion, déchristianisation et guerres liturgiques</h2>
-	</a></p>
-	<p>Chaque année, le Carême offre à l'Église de France une scène d'observation privilégiée. Pendant ces quarante jours où les paroisses accueillent des fidèles souvent absents le reste de l'année, avec le Mercredi des Cendres en point d'orgue, les questions liturgiques reviennent avec une régularité troublante : faut-il s'agenouiller pendant la consécration ? À quel moment exact ? Le fidèle doit-il faire une génuflexion avant de communier à genoux ou bien rester debout ?</p>
-
-	<p><a href="4251" title="Liturgie, génuflexion, déchristianisation et guerres liturgiques"><img src="images/cloitre.jpg" alt="Liturgie, génuflexion, déchristianisation et guerres liturgiques" width="100%"></a><br /><em>Liturgie, génuflexion, déchristianisation et guerres liturgiques</em></p>
-
-	<p><a href="2871" title="Pierre Hillard s'inquiète-t-il pour la vente de ses livres ?">
-	<h2>Pierre Hillard s'inquiète-t-il pour la vente de ses livres ?</h2>
-	</a></p>
-	<p>Le petit milieu dissident a ses feuilletons, et il en traverse actuellement l'un des plus étranges que nous ayons suivis : Pierre Hillard, auteur le plus attaqué de la sphère antimondialiste, s'est soudainement rapproché de ceux-là mêmes qui le couvraient d'insultes hier. Des solidarités forgées pendant trois ans ont volé en éclats en quelques semaines, sans un mot d'explication.</p>
-
-	<p><a href="2871" title="Pierre Hillard s'inquiète-t-il pour la vente de ses livres ?"><img src="images/chiassidence.jpg" alt="Pierre Hillard s'inquiète-t-il pour la vente de ses livres ?" width="100%"></a><br /><em>Pierre Hillard s'inquiète-t-il pour la vente de ses livres ?</em></p>
-
-	<p><a href="2958" title="Haut-Karabakh, la guerre de 2020 contre les Arméniens">
-	<h2>Haut-Karabakh, la guerre de 2020 contre les Arméniens</h2>
-	</a></p>
-	<p>Le 27 septembre 2020, l'Azerbaïdjan, appuyé par la Turquie, déclencha une offensive générale contre le Haut-Karabakh, l'Artsakh des Arméniens, cette terre montagneuse où le christianisme s'est enraciné dès le IVe siècle et où se dressent des milliers d'églises et de khatchkars, croix de pierre gravées.</p>
-
-	<p><a href="2958" title="Haut-Karabakh, la guerre de 2020 contre les Arménien"><img src="images/haut-karabakh.png" alt="Haut-Karabakh, la guerre de 2020 contre les Arménien" width="100%"></a><br /><em>Haut-Karabakh, la guerre de 2020 contre les Arménien</em></p>
-
-	<p><a href="1648" title="Monsieur K : récit d'une fuite hors d'Europe">
-	<h2>Monsieur K : récit d'une fuite hors d'Europe</h2>
-	</a></p>
-	<p>Le 27 juin 2026, un avion en provenance de Paris se pose à Saint-Jacques-de-Compostelle, en Galice. À son bord, un homme qui ne se doute de rien : comme à son habitude, après six à huit semaines de labeur en Île-de-France, Monsieur K vient retrouver sa femme et ses enfants dans le foyer familial.</p>
-
-	<p><a href="1648" title="Monsieur K : récit d'une fuite hors d'Europe"><img src="images/odyssey-mk.png" alt="Monsieur K : récit d'une fuite hors d'Europe" width="100%"></a><br /><em>Monsieur K : récit d'une fuite hors d'Europe</em></p>
-
-	<p><a href="7312" title="Le génocide des chrétiens d'Arménie">
-	<h2>Le génocide des chrétiens d'Arménie</h2>
-	</a></p>
-	<p>Le 24 avril 1915, à Constantinople, des centaines d'intellectuels, prêtres, journalistes et notables arméniens étaient arrêtés puis déportés. C'est le début d'un des plus grands crimes de l'histoire moderne : l'extermination des Arméniens de l'Empire ottoman. Les massacres se poursuivirent entre 1918 et 1923, ce qui illustre la continuité entre la période ottomane et le Mouvement national turc d'Atatürk.</p>
-
-	<p><a href="7312" title="Le génocide des chrétiens d'Arménie"><img src="images/armenie01.png" alt="Le génocide des chrétiens d'Arménie" width="100%"></a><br /><em>Le génocide des chrétiens d'Arménie</em></p>
-
-	<p><a href="2157" title="Peuples chrétiens enracinés : la leçon de résistance de Bachir Gemayel">
-	<h2>La leçon de résistance de Bachir Gemayel</h2>
-	</a></p>
-	<p>L'histoire du XXe siècle n'a pas été seulement celle des empires et des idéologies : elle fut aussi celle de petits peuples enracinés, attachés à leur terre, à leur foi et à leurs traditions, qui refusèrent de se laisser dissoudre dans les grands mouvements de conquête du siècle, qu'ils fussent marxistes ou islamistes. Parmi les figures emblématiques de cette résistance, Bachir Gemayel occupe une place singulière.</p>
-
-	<p><a href="2157" title="Peuples chrétiens enracinés : la leçon de résistance de Bachir Gemayel"><img src="images/bachir-gemayel.png" alt="Peuples chrétiens enracinés : la leçon de résistance de Bachir Gemayel" width="100%"></a><br /><em>Peuples chrétiens enracinés : la leçon de résistance de Bachir Gemayel (ici à droite)</em></p>
-
-	<h2>🔵 Ligne éditoriale des <b><span class="blue">« Carnets de réflexion »</span></b></h2>
-
-	<p>La France traverse une période où la liberté d'expression et la pensée critique sont de plus en plus menacées par <strong>une gauche médiatique et politique qui impose sa vision du monde</strong> comme une vérité absolue.</p>
-
-	<p>Les articles des <b><span class="blue">« Carnets de réflexion »</span></b> en témoignent, la police de la pensée cherche à museler toute dissidence, une idéologie tyrannique s'installe. Par exemple, les attaques médiatiques comme celle de Patrick Cohen qui minimise le succès de la visite du pape Léon XIV à Paris en septembre 2026 en parlant d'illusion d'optique montrent une volonté de disqualifier, marginaliser et réduire au silence ceux qui osent défendre des valeurs chrétiennes.</p>
-
-	<p>Dans ce contexte hostile, les <strong>catholiques conservateurs</strong> ont un rôle crucial à jouer. Nous sommes les gardiens d'une tradition qui refuse de se soumettre aux diktats d'une intelligentsia qui méprise la foi, la famille et la patrie. S'agenouiller à la messe, défendre les racines matérielles de l'Église, ou refuser l'abstention religieuse ne sont pas des actes nostalgiques, mais des gestes de résistance face à une modernité qui nie l'homme dans sa dimension spirituelle.</p>
-
-	<p>Les catholiques ne sont plus une majorité en France, cependant nos voix restent indispensables pour rappeler que la société ne peut se construire sans référence à un ordre moral et transcendant.</p>
-
-	<p>Face à cette offensive, il est temps de se lever. Non pas pour imposer une vision, mais <strong>pour défendre la liberté de penser, de croire et de vivre selon sa conscience</strong>. Les catholiques conservateurs ne doivent pas se laisser intimider. Nous devons, au contraire, incarner une alternative courageuse, fidèle à la tradition, mais ouverte au débat. Car c'est dans la fidélité à notre héritage que nous trouverons la force de résister à l'asphyxie des idées et à la tyrannie du politiquement correct.</p>
-
-	<p>La bataille est culturelle, médiatique et spirituelle. Elle ne fait que commencer!</p>
-
-	<h2>🔵 A qui s'adresse ce blog ?</h2>
-
-	<p>Mes <b><span class="blue">« Carnets de réflexion »</span></b> sur l'évolution du monde contemporain et ses conséquences peuvent intéresser ceux qui recherchent une perspective alternative sur les enjeux actuels vus par un catholique observant. Il faut stimuler le débat et la réflexion sur ces questions ! Mon but reste de partager mes idées dans ces modestes pages dont le letmotiv est <em>D'abord réfléchir, ensuite agir</em>.</p>
-
-	<p>Cependant au-delà des articles de fond, l'actualité quotidienne reste marquée par des évènements et rencontres, des vidéos nouvellement parues sur Youtube ou Odysee, et l'objectif est bien de continuer à en parler régulièrement.</p>
-
-	<p><u>Disclaimer</u> : le fait de citer des personnes comme Alexandre Douguine, <a href="6521" title="Christian Bouchet">Christian Bouchet</a>, <a href="4295" title="Claudio Mutti">Claudio Mutti</a>, Alain Soral, <a href="1245" title="Yvan Benedetti">Yvan Benedetti</a>, Thierry Meyssan, <a href="3928" title="Stanislas Berton">Stanislas Berton</a>, Youssef Hindi, Mike Borowski, Pierre-Antoine Plaquevent, <a href="4173" title="Idriss Aberkane dans Wikipedia">Idriss Aberkane tel qu'en parle Wikipedia</a> etc. ne signifie absolument pas que les <b><span class="blue">« Carnets de réflexion »</span></b> endossent en aucune manière les idées ou positions de tout ce beau monde. Ne vous emballez pas.</p>
-
-	<p>Bonne lecture de mes écrits personnels.</p>
-
-	<p>J'ai aussi fait une petite recension des <a href="6153" title="Les blogs catholiques">blogs catholiques</a> que j'aime consulter. ☺️</p>
-
-	<h2>🔵 L'actualité des blogs que je lis</h2>
-
-	<p>Les sites web mal-pensants présentent une opinion différente des <a href="5942" title="Les médias mainstream">médias mainstream</a> dont nous savons qu'ils mentent (Alexandre Soljenitsyne). Ma recension de blogs que je lis permet de suivre une actualité alternative d'informations, connaître des sites et des portails non macroniens, rechercher du contenu sur l'Ukraine, le mondialisme, les patriotes, l'affaire <a href="4173">Fact and furious</a> etc.</p>
-
-	<p>Vous en avez marre de la bien-pensance au sens de Soljenitsyne et sa citation? Je consulte chaque jour des sites web mal-pensants et j'en parle sur mes <b><span class="blue">« Carnets de réflexion »</span></b> en fonction de l'actualité et de ce qui y est publié par les auteurs. L'actualité peut être quotidienne ou hebdomadaire. Sans endosser le contenu des blogs alternatifs que je lis, pour le moins je mets en évidence leur actualité pour vous permettre de rebondir sur les sujets que vous suivez pour vivre sans mentir.</p>
-
-	<h3>Voir <a href="liens" title="Les sites web amis">Les sites web amis</a> des <b><span class="blue">« Carnets de réflexion »</span></b>.</h3>
-
-	<p>Je vous invite à consulter les sources d'informations alternatives qui vous permettront de découvrir des auteurs, des blogs dissidents et leurs analyses. N'oubliez jamais la phrase du plus grand des dissidents: « notre liberté se bâtit sur ce qu'autrui ignore de nos existences ». Concernant sa citation sur l'Ukraine il faut d'ailleurs relire son texte « Comment réaménager notre Russie, réflexions dans la mesure de mes forces » publié en 1990 après la chute du mur de Berlin.</p> 
-
-	<p>Il y a une vraie urgence à voir clair dans le chaos médiatique et les manipulations géopolitiques, c'est ce que proposent les <b><span class="blue">« Carnets de réflexion »</span></b> pour situer son apport au débat au sein de la dissidence catholique. Je vous souhaite le temps et l'énergie de creuser sans relâche tous les sujets, de questionner les récits officiels comme les théories alternatives, de rechercher la foi dans le Christ et de trouver la force de distinguer la vérité des illusions.</p> 
-
-	<p>Si les <b><span class="blue">« Carnets de réflexion »</span></b> vous donne les outils pour agir et résister, le pari sera gagné - avec l'aide du Christ — parce que le monde a besoin de ceux qui osent penser hors des sentiers battus.</p>
-
-	<p>Je vous souhaite de trouver au quotidien la paix, la clarté et la force dans ce qui compte vraiment pour vous. Que le Christ se fasse entendre dans vos vies. Que la lecture du blog apporte des réponses à vos questions, mais aussi des moments de sérénité et l'opportunité de cultiver votre intelligence et vous rapprocher d'autres personnes, malgré les divergences qui peuvent nous séparer.</p>
-
-	<p>➽ Si vous êtes éditeur de blog politique et en avez marre de la dictature de la bien-pensance ? Si vous souhaitez vous faire connaître, je lirais vos pages avec intérêt. Je parcours le web tous les jours à la recherche d'actualité alternative, je suis susceptible de commenter ici même votre dernier billet d'actualité. Pour me contacter, cliquer <a href="contact" title="Contact">ici</a>.</p>
-
-  </div>
-
-  <section id="articlesright">
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="6523" title="Les catholiques, une minorité en France">
-	<h5>Les catholiques, une minorité en France</h5>
-	</a></header>
-	</p>Entretien avec Yann Raison du Cleuziou, spécialiste de la sociologie du catholicisme français</p>
-      <a href="6523" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="2357" title="Évangile de Saint Marc 4:22, une lumière contre les sociétés secrètes">
-	<h5>Évangile de Saint Marc 4:22, une lumière contre les sociétés secrètes</h5>
-	</a></header>
-	</p>Les francs-maçons prétendent que les Saintes Écritures contiendraient des messages cachés</p>
-      <a href="2357" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="6241" title="Idéologie tyrannique de la gauche et dénigrement médiatique">
-	<h5>Idéologie tyrannique de la gauche et dénigrement médiatique</h5>
-	</a></header>
-	</p>Le paysage médiatique est marqué par une polarisation idéologique où l'intelligentsia impose sa vision</p>
-      <a href="6241" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="8417" title="Rejet de l'establishment progressiste, quand les peuples se rebellent">
-	<h5>Rejet de l'establishment progressiste, quand les peuples se rebellent</h5>
-	</a></header>
-	<p>Depuis plusieurs années, un phénomène de fond traverse les sociétés occidentales</p>
-	<a href="8417" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="9831" title="Conspiracy Watch, une officine de censure au service d'un agenda politique">
-	<h5>Conspiracy Watch, une officine de censure au service d'un agenda politique</h5>
-	</a></header>
-	<p>Entre financements opaques et liens avec la Fondation de David de Rothschild à l'intégrité douteuse</p>
-	<a href="9831" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="4173" title="L'« affaire Fact & Furious », Wikipedia et Idriss Aberkane">
-	<h5>L'« affaire Fact & Furious », Wikipedia et Idriss Aberkane</h5>
-	</a></header>
-	<p>La douille des blogs de fast-checking pour nous ramener dans le droit chemin couronne le dispositif de désinformation</p>
-	<a href="4173" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="4872" title="« L'Antenne des Fidèles », émission catholique sur YouTube">
-	<h5>« L'Antenne des Fidèles », émission catholique sur YouTube</h5>
-	</a></header>
-	<p>Un espace de dialogue et de réflexion pour les catholiques engagés, animé par Napo</p>
-	<a href="4872" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="6742" title="S'agenouiller à la messe, un geste de foi entre tradition et modernité">
-	<h5>S'agenouiller à la messe, un geste de foi entre tradition et modernité</h5>
-	</a></header>
-	<p>Un geste liturgique essentiel lié à la reconnaissance de la présence réelle du Christ dans l'Eucharistie</p>
-	<a href="6742" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="6521" title="Qui est Christian Bouchet ?">
-	<h5>Qui est Christian Bouchet ?</h5>
-	</a></header>
-	</p>Militant de la droite radicale et nationaliste-révolutionnaire, Christian Bouchet est aussi une figure de l'ésotérisme</p>
-      <a href="6521" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="1234" title="Les militants de la droite nationale se trompent d'ennemi">
-	<h5>Les militants de la droite nationale se trompent d'ennemi</h5>
-	</a></header>
-	<p>La lutte contre le gauchisme, véritable obsession, est un leurre. L'ennemi reste le judaïsme politique</p>
-	<a href="1234" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="8937" title="Assassinat de Quentin, l'extrême gauche tue">
-	<h5>Assassinat de Quentin, l'extrême gauche tue</h5>
-	</a></header>
-	<p>Quentin, 23 ans, militant catholique engagé à droite, actif dans la chorale de sa paroisse, assassiné par l'extrême gauche</p>
-	<a href="8937" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="9467" title="Jacques-Elie Favrot mis en examen pour complicité de meurtre">
-	<h5>Jacques-Elie Favrot mis en examen pour complicité de meurtre</h5>
-	</a></header>
-	<p>Six autres individus, âgés de 20 à 26 ans, ont été mis en examen pour homicide volontaire</p>
-	<a href="9467" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="8634" title="Odysee, une alternative à la censure de YouTube">
-	<h5>Odysee, une alternative à la censure de YouTube</h5>
-	</a></header>
-	<p>La politique de modération est partiale et idéologiquement biaisée sur les sujets sensibles</p>
-	<a href="8634" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="9728" title="Les chrétiens de Gaza, une communauté en danger">
-	<h5>Les chrétiens de Gaza, une communauté en danger</h5>
-	</a></header>
-	<p>Avec la guerre dans la bande de Gaza, leur situation s'est dramatiquement détériorée</p>
-	<a href="9728" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="8762" title="Les catholiques américains et le sionisme, une distance théologique et politique">
-	<h5>Les catholiques américains et le sionisme, une distance théologique et politique</h5>
-	</a></header>
-	<p>Le salut des âmes n'est pas lié à la création d'un État juif moderne</p>
-	<a href="8762" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="7829" title="Sheldon Adelson, le milliardaire qui a financé Trump et le mouvement Chabad-Loubavitch">
-	<h5>Sheldon Adelson, le milliardaire qui a financé Trump et le mouvement Chabad-Loubavitch</h5>
-	</a></header>
-	<p>Une figure très influente de la politique américaine et israélienne</p>
-	<a href="7829" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="1634" title="Jeffrey Epstein et le Mega Group, réseau d'influence au service d'Israël">
-	<h5>Jeffrey Epstein et le Mega Group, réseau d'influence au service d'Israël</h5>
-	</a></header>
-	<p>Des figures de la diaspora juive américaine au cœur des scandales qui ont ébranlé les élites mondiales</p>
-	<a href="1634" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="6943" title="Les Juifs ashkénazes, une histoire khazare">
-	<h5>Les Juifs ashkénazes, une histoire khazare</h5>
-	</a></header>
-	<p>Les Juifs d'Europe de l'Est ne descendent pas des anciens Hébreux de Palestine, mais des Khazars</p>
-	<a href="6943" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="1657" title="Jeffrey Epstein, un agent du Mossad, les services secrets israéliens">
-	<h5>Jeffrey Epstein, un agent du Mossad, les services secrets israéliens</h5>
-	</a></header>
-	<p>Derrière la façade se cache une réalité troublante : celle d'un agent d'influence au service du Mossad</p>
-	<a href="1657" class="readmore">A lire</a> </article>
-    <article>
-      <figure> <img src="images/articleimage.jpg" alt="/"> </figure>
-	<header><a href="7436" title="Être un conservateur catholique">
-	<h5>Être un conservateur catholique</h5>
-	</a></header>
-	</p>S'enraciner d'abord dans une relation personnelle et intime avec Dieu, vécue à travers la prière</p>
-      <a href="7436" class="readmore">A lire</a> </article>
-  </section>
-
-</div>
-<div id="footerwrap">
-  <footer id="mainfooter" class="bodywidth clear">
-    <nav class="clear">
-      <ul>
-        <li><a href="/">Accueil</a></li>
-        <li><a href="apropos">A propos</a></li>
-        <li><a href="articles">Articles</a></li>
-        <li><a href="sitemap">Plan</a></li>
-        <li><a href="liens">Liens</a></li>
-        <li><a href="contact">Contact</a></li>
-      </ul>
-    </nav>
-    <p class="copyright">Website Template By Tristar &amp; Modified By OS Templates</p>
+  <main>
+
+    <!-- Accueil -->
+    <section id="accueil">
+      <div class="hero-box">
+        <h2>Bienvenue parmi nous</h2>
+        <p>
+          Que vous soyez paroissien de longue date, de passage dans notre ville ou simplement en recherche de sens,
+          les portes de notre église vous sont ouvertes. Nous sommes heureux de vous accueillir pour prier,
+          célébrer et partager ensemble la joie de l’Évangile.
+        </p>
+        <p class="hero-quote">
+          « Venez à moi, vous tous qui peinez sous le poids du fardeau, et moi, je vous procurerai le repos. » — Matthieu 11, 28
+        </p>
+      </div>
+    </section>
+
+    <!-- Horaires -->
+    <section id="horaires">
+      <h2>Horaires des célébrations</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Messes dominicales</h3>
+          <ul>
+            <li><strong>Samedi :</strong> 18h30 (messe anticipée)</li>
+            <li><strong>Dimanche :</strong> 9h30 &amp; 11h00</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Messes en semaine</h3>
+          <ul>
+            <li><strong>Mardi &amp; Jeudi :</strong> 18h30</li>
+            <li><strong>Mercredi &amp; Vendredi :</strong> 9h00</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Prière &amp; Confessions</h3>
+          <ul>
+            <li><strong>Adoration :</strong> Vendredi 17h30 – 18h30</li>
+            <li><strong>Confessions :</strong> Samedi 10h00 – 11h30</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Actualités -->
+    <section id="actualites">
+      <h2>Vie de la paroisse &amp; Actualités</h2>
+      <div class="grid">
+        <div class="card">
+          <span class="date-tag">Prochainement</span>
+          <h3>Veillée de prière mensuelle</h3>
+          <p>Rendez-vous le premier vendredi du mois à 20h00 dans l’église pour un temps de louange et d’adoration eucharistique.</p>
+        </div>
+        <div class="card">
+          <span class="date-tag">Inscriptions</span>
+          <h3>Catéchisme &amp; Aumônerie</h3>
+          <p>Les inscriptions pour l’année pastorale sont ouvertes. N’hésitez pas à contacter l’accueil paroissial pour plus de renseignements.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sacrements -->
+    <section id="sacrements">
+      <h2>Sacrements</h2>
+      <div class="card">
+        <p>
+          Pour toute demande concernant un <strong>baptême</strong>, une <strong>préparation au mariage</strong>,
+          la <strong>confirmation</strong>, l’<strong>onction des malades</strong> ou des <strong>obsèques</strong>,
+          nous vous invitons à vous adresser au secrétariat paroissial.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Accueil &amp; Contact</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Adresse</h3>
+          <p>
+            Église Saint-Joseph<br>
+            12 rue de l’Église<br>
+            75000 Ville
+          </p>
+        </div>
+        <div class="card">
+          <h3>Secrétariat</h3>
+          <p>
+            <strong>Tél. :</strong> 01 23 45 67 89<br>
+            <strong>Email :</strong> contact@paroisse-exemple.fr<br>
+            <strong>Permanences :</strong> Mardi au samedi, 9h30 – 12h00
+          </p>
+          <a class="btn" href="mailto:contact@paroisse-exemple.fr">Écrire à la paroisse</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Paroisse Saint-Joseph — Tous droits réservés.</p>
   </footer>
 
-<div style="visibility: hidden;">
-<a target="_top" href="http://extremetracking.com/open?login=edigofer">
-<img src="http://t1.extreme-dm.com/i.gif" height=38
-border=0 width=41 alt="/"></a><script language="javascript1.2"><!--
-EXs=screen;EXw=EXs.width;navigator.appName!="Netscape"?
-EXb=EXs.colorDepth:EXb=EXs.pixelDepth;//-->
-</script><script language="javascript"><!--
-EXd=document;EXw?"":EXw="na";EXb?"":EXb="na";
-EXd.write("<img src=\"http://t0.extreme-dm.com",
-"/0.gif?tag=edigofer&j=y&srw="+EXw+"&srb="+EXb+"&",
-"l="+escape(EXd.referrer)+"\" height=1 width=1>");//-->
-</script><noscript><img height=1 width=1 alt="/"
-src="http://t0.extreme-dm.com/0.gif?tag=edigofer&j=n"></noscript>
-</div>
-
-</div>
 </body>
 </html>
